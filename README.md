@@ -126,20 +126,16 @@ This project includes a fully interactive dashboard created using Streamlit. The
 ## Temperature Anomalies
 ![Anomalies](images/temperature_anomalies.png)
 
-## Anomaly Detection Output
+Anomaly Detection Output
 
 The project detects unusual temperature values and saves them in:
 
-```text
 outputs/anomaly_tables/temperature_anomalies.csv
-
-# Forecast Output
+Forecast Output
 
 The future temperature predictions are saved in:
 
-```text
 outputs/anomaly_tables/future_temperature_forecast.csv
-```
 
 # Sample Insights
 

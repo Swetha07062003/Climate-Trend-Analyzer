@@ -97,40 +97,34 @@ streamlit run app/app.py
 This project includes a fully interactive dashboard created using Streamlit. The dashboard contains climate charts, anomaly tables, forecast tables, and separate tabs for easier navigation.
 
 # Dashboard Screenshots
-
 ## Main Dashboard View 1
-
-![Dashboard 1](images/dashboard1.png)
+![Dashboard 1](images/Dashboard1.png)
 
 ## Main Dashboard View 2
-
-![Dashboard 2](images/dashboard2.png)
+![Dashboard 2](images/Dashboard2.png)
 
 ## Main Dashboard View 3
-
-![Dashboard 3](images/dashboard3.png)
+![Dashboard 3](images/Dashboard3.png)
 
 ## Main Dashboard View 4
-
-![Dashboard 4](images/dashboard4.png)
+![Dashboard 4](images/Dashboard4.png)
 
 # Generated Graphs
 
 ## Temperature Trend
-
-![Temperature Trend](outputs/charts/temperature_trend.png)
+![Temperature Trend](images/temperature_trend.png)
 
 ## Rainfall Trend
-
-![Rainfall Trend](outputs/charts/rainfall_trend.png)
+![Rainfall Trend](images/rainfall_trend.png)
 
 ## Correlation Heatmap
-
-![Correlation Heatmap](outputs/charts/correlation_heatmap.png)
+![Correlation Heatmap](images/correlation_heatmap.png)
 
 ## Future Temperature Forecast
+![Forecast](images/future_temperature_forecast.png)
 
-![Forecast](outputs/charts/future_temperature_forecast.png)
+## Temperature Anomalies
+![Anomalies](images/temperature_anomalies.png)
 
 # Anomaly Detection Output
 
